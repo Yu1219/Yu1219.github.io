@@ -1,33 +1,21 @@
-# Yu Sakurai — Research Portfolio
+# Yu Sakurai, PhD
 
-Public research and pharmaceutical R&D portfolio for Yu Sakurai, PhD.
+[Public portfolio](https://yu1219.github.io/) covering targeted lipid nanoparticles, RNA delivery and pharmaceutical development.
 
-Website: https://yu1219.github.io/
+## Publishing
 
-The site covers targeted lipid nanoparticles, RNA delivery, ophthalmic formulation development, manufacturing technology and external technology assessment. It includes research case studies, a publication list and a downloadable CV.
+GitHub Pages serves the root of `main` directly. The repository includes the pre-rendered page, content and local assets. No dependency installation or server-side build is required.
 
-## Hosting
+1. Edit the source records in `content/` or the template in `scripts/render-research.cjs`. Publication markup comes from `scripts/publications.cjs`.
+2. Run `node scripts/render-research.cjs` to refresh `index.html`. The generator checks unique IDs and internal links. When changing browser scripts or CSS, bump the version in the generator.
+3. Preview with `python -m http.server 8000 --bind 127.0.0.1` and open [the local page](http://127.0.0.1:8000/). Check both mobile and desktop. Include the generated HTML in the change.
 
-This is a static website. GitHub Pages publishes the `main` branch from `/ (root)`. No build step or package installation is required; `.nojekyll` disables Jekyll processing.
+## Site behavior
 
-For a local preview, run `python -m http.server 8000` in this folder and open `http://localhost:8000/`.
+The full profile, career, study details, patent publications and bibliography are available as HTML. The scripts enhance navigation and search. `library.js` starts with six featured papers and lets readers search all publications by title, author, journal, identifier or year. Individual papers retain stable anchors and show online and journal dates separately where known.
 
-## Contents
+The first three studies show how an alternative hypothesis changed the direction of an investigation. The DoE example sits with formulation and data analysis. Expand each study to read the evidence. The three original graphical abstracts link to full-size files with complete citations. See [figure sources, reuse terms and hashes](RESEARCH_FIGURE_SOURCES.md).
 
-- `index.html`: rendered profile and publication fallback for readers without JavaScript.
-- `app.js` and `content/*.json`: interactive research themes, career and publication browsing.
-- CSS files and `assets/`: presentation and images.
-- `cv/CV.pdf`: two-page recruiter CV.
-- `robots.txt`, `sitemap.xml` and page metadata: public discoverability.
+Patent entries contain titles and linked publication numbers. A publication record does not necessarily represent a distinct invention. The downloadable CV is in `cv/CV.pdf`.
 
-Keep the rendered HTML and JSON content consistent when updating the profile. Publication identifiers, dates and attribution should remain source-based.
-
-## Published research figures
-
-Three equally weighted research examples show how Yu questions delivery assumptions: vascular normalization, transcytosis and transferring an uptake mechanism to a new cell type. These illustrate a transferable scientific approach within a broader targeted-LNP and pharmaceutical R&D profile. Expand the study rows for experimental context, personal contributions and supporting papers; a further row covers the DoE formulation example.
-
-The expanded studies retain three original graphical abstracts with explanations, source-paper links and full citations. Images open at full resolution and retain their original proportions. Figure sources, reuse terms and file hashes are recorded in [RESEARCH_FIGURE_SOURCES.md](RESEARCH_FIGURE_SOURCES.md).
-
-Edit the introduction in `content/profile.json`, studies and figure metadata in `content/projects.json`, featured-paper selection in `content/publications.json`, and patent titles and publication numbers in `content/patents.json`. Patent entries show only the published title and publication number; inventor and applicant names are excluded from the published data. Run `node scripts/render-research.cjs` to refresh the matching static HTML. This script needs only Node.js; no package installation is required. It updates the introduction, overview, research, featured papers and patents, preserving the complete publication fallback. Bump the asset/data revision in `index.html` and `app.js` when publishing changes so cached assets are refreshed.
-
-Prepared from the portfolio revision published on 25 September 2026. Private working notes and original source documents are not included.
+Typography uses locally served Newsreader and DM Sans from Fontsource. The OFL licenses are included in `assets/fonts/`.

@@ -4,7 +4,7 @@
   "position": "Senior Scientist",
   "organization": "Boehringer Ingelheim",
   "location": "Germany",
-  "positioning": "I combine targeted LNP expertise with cross-disciplinary thinking to solve RNA-delivery problems. I turn new hypotheses into experiments that guide the next development decision.",
+  "positioning": "I look for unexpected routes into cells and design lipid nanoparticles to use them. In industry, I introduced a new excipient into an ophthalmic drug development project.",
   "cv": "cv/CV.pdf",
   "links": [
     {
@@ -55,7 +55,7 @@
       "text": "Academic experience establishing LNP manufacturing and evaluation methods, applying DoE, and supervising graduate and international students. Pharmaceutical experience includes multidisciplinary teams and external partnerships."
     }
   ],
-  "workingApproach": "I question the assumptions behind a delivery problem, connect clues across disciplines and test an alternative explanation. These studies show that approach in practice.",
+  "workingApproach": "I look for the assumption that might be limiting a formulation. In these preclinical studies, I drew on cell and tissue biology to test different explanations for where particles go.",
   "cvRevisionDate": "2026-09-25",
   "email": "serendipity100111@gmail.com",
   "userConfirmedClaims": {
@@ -140,7 +140,7 @@
     }
   ],
   "profileUpdatedOn": "2026-09-25",
-  "contactScope": "Interested in Principal Scientist and Senior Principal Scientist opportunities in targeted LNPs, RNA delivery and formulation development, with responsibility for scientific strategy and technical evaluation.",
+  "contactScope": "I’m interested in Principal Scientist and Senior Principal Scientist roles in targeted LNPs, RNA delivery and formulation development, especially those involving scientific strategy and technical evaluation.",
   "searchTopics": [
     "Targeted lipid nanoparticles (LNPs)",
     "Extrahepatic RNA delivery",
@@ -154,33 +154,27 @@
     "Scientific mentoring"
   ],
   "seo": {
-    "title": "Yu Sakurai | Targeted LNP & Ophthalmic Drug Development",
-    "description": "Yu Sakurai, PhD: targeted LNP and RNA delivery, ophthalmic development, new excipient introduction and external technology due diligence."
+    "title": "Yu Sakurai, PhD | Targeted LNPs & RNA Delivery",
+    "description": "Senior Scientist at Boehringer Ingelheim in Germany. Explore Yu Sakurai’s work in targeted RNA delivery, ophthalmic formulation development and technology assessment."
   },
   "industryContributions": [
     {
       "id": "excipients",
-      "label": "OPHTHALMIC DEVELOPMENT",
-      "title": "From excipient evaluation to project adoption.",
-      "contribution": "Worked on new-modality development and new excipient evaluation in ophthalmology. Coordinated with internal legal and patent teams and held technical discussions with multiple external partners.",
-      "resultLabel": "PROJECT OUTCOME",
-      "result": "Introduced a new excipient into an ophthalmic development project."
+      "title": "Introduced a new excipient in ophthalmology",
+      "label": "Ophthalmic development",
+      "contribution": "I evaluated candidate materials for new ophthalmic modalities, coordinated with legal and patent specialists, and worked through technical questions with several external partners. The project adopted one of the excipients I evaluated."
     },
     {
       "id": "manufacturing",
-      "label": "MANUFACTURING CAPABILITIES",
-      "title": "Lead equipment selection and procurement.",
-      "contribution": "Led equipment selection, technical alignment and procurement for new manufacturing technologies.",
-      "resultLabel": "CROSS-PROJECT CONTRIBUTION",
-      "result": "Provided technical and manufacturing support to other internal projects."
+      "title": "Led equipment selection and procurement",
+      "label": "Manufacturing",
+      "contribution": "I coordinated technical requirements across teams and led equipment selection and procurement for new manufacturing technologies. I also supported other teams with formulation and manufacturing questions."
     },
     {
       "id": "dd",
-      "label": "EXTERNAL TECHNOLOGY ASSESSMENT",
-      "title": "Modality assessment & technical due diligence.",
-      "contribution": "Contributed specialist scientific input to early-stage discussions on new therapeutic modalities and technical due diligence on external technologies.",
-      "resultLabel": "MY ROLE",
-      "result": "Participated in on-site visits as a member of the evaluation team."
+      "title": "Evaluated external technologies on site",
+      "label": "Technical due diligence",
+      "contribution": "As part of the due diligence team, I assessed external technologies during site visits. I also advised colleagues evaluating new therapeutic modalities at an early stage."
     }
   ],
   "industryEvidence": {
@@ -206,9 +200,7 @@
     }
   ],
   "hero": {
-    "headline": "Targeted LNPs.",
-    "statement": "New hypotheses.\nRigorous experiments.",
-    "approachTitle": "Question. Connect. Test.",
-    "approachText": "Connect formulation science with cell and tissue biology, then design experiments that distinguish competing explanations."
+    "specialty": "Targeted LNPs for RNA delivery",
+    "description": "I look for unexpected routes into cells and design lipid nanoparticles to use them. In industry, I introduced a new excipient into an ophthalmic drug development project."
   }
 }

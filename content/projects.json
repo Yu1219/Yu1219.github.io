@@ -49,8 +49,8 @@
     },
     "hook": {
       "label": "VASCULAR NORMALIZATION",
-      "question": "Could more mature vessels improve delivery?",
-      "evidence": "VEGFR2-targeted siRNA improved nanoparticle delivery in preclinical tumors. Mechanistic experiments implicated remodeling of the surrounding matrix.",
+      "question": "Could less leaky vessels improve delivery?",
+      "evidence": "As tumor vessels matured, particles spread more effectively through the tissue. We traced part of that change to remodeling of the surrounding matrix.",
       "skill": "Treat tissue biology as a design variable."
     }
   },
@@ -82,8 +82,8 @@
     "evidenceNote": "The primary paper reports Caveolin-1 co-silencing in a renal cell carcinoma model. The effect supports involvement of a transcellular mechanism in this setting; it does not establish a universal explanation for the EPR effect. First authorship is verified. No historical priority or sole-inventor claim is made.",
     "hook": {
       "label": "TRANSCYTOSIS & THE EPR EFFECT",
-      "question": "Could active transport help explain tumor delivery?",
-      "evidence": "Caveolin-1 perturbation supported a transcellular contribution to liposome accumulation in a renal tumor model.",
+      "question": "Could liposomes cross through cells as well as between them?",
+      "evidence": "In a renal tumor model, testing the role of Caveolin-1 provided evidence that transcytosis contributed to liposome accumulation.",
       "skill": "Test an alternative to the prevailing explanation."
     }
   },
@@ -156,8 +156,8 @@
     },
     "hook": {
       "label": "A NEW TARGET CELL",
-      "question": "Could a familiar uptake mechanism reach a new cell type?",
-      "evidence": "An ApoE-mediated uptake hypothesis led to siRNA delivery to lymphatic endothelial cells and in vivo VEGFR3 silencing.",
+      "question": "Could a mechanism linked to liver uptake work elsewhere?",
+      "evidence": "We found that ApoE helped lymphatic endothelial cells take up LNPs. The delivered siRNA reduced VEGFR3 expression in vivo.",
       "skill": "Transfer a biological insight to a new context."
     }
   },
